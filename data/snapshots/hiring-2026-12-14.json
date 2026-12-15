@@ -3,9 +3,9 @@
     "id": "run-2026-12-14",
     "periodStart": "2026-12-14",
     "periodEnd": "2026-12-20",
-    "startedAt": "2026-12-14T05:14:12.291Z",
-    "finishedAt": "2026-12-14T05:14:12.291Z",
-    "status": "failed",
+    "startedAt": "2026-12-15T11:35:42.094Z",
+    "finishedAt": "2026-12-15T11:35:42.094Z",
+    "status": "partial",
     "triggeredBy": "cron",
     "meetingId": "hiring"
   },
@@ -15,129 +15,114 @@
       "metricId": "hiring_plan",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
+      "raw": 29,
       "denominator": null,
       "normalized": null,
       "priorRaw": 29,
       "priorNormalized": null,
       "delta": null,
-      "health": "missing",
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— openings",
-      "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page"
-      ]
+      "caption": "29 openings",
+      "rowCount": 24,
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
       "metricId": "hiring_open_roles",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
+      "raw": 24,
       "denominator": null,
       "normalized": null,
       "priorRaw": 24,
       "priorNormalized": null,
       "delta": null,
-      "health": "missing",
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— open",
-      "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page"
-      ]
+      "caption": "24 open",
+      "rowCount": 24,
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
       "metricId": "hiring_in_process",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
-      "denominator": null,
-      "normalized": null,
+      "raw": 50,
+      "denominator": 24,
+      "normalized": 100,
       "priorRaw": 50,
       "priorNormalized": 100,
-      "delta": null,
-      "health": "missing",
+      "delta": 0,
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— candidates",
-      "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page",
-        "denominator metric \"hiring_open_roles\" for \"hiring_in_process\" has no value"
-      ]
+      "caption": "50 candidates",
+      "rowCount": 50,
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
       "metricId": "hiring_offers_out",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
+      "raw": 0,
       "denominator": null,
       "normalized": null,
       "priorRaw": 0,
       "priorNormalized": null,
       "delta": null,
-      "health": "missing",
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— out",
+      "caption": "0 out",
       "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page"
-      ]
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
       "metricId": "hiring_accepted",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
-      "denominator": null,
-      "normalized": null,
+      "raw": 2,
+      "denominator": 29,
+      "normalized": 7,
       "priorRaw": 2,
       "priorNormalized": 7,
-      "delta": null,
-      "health": "missing",
+      "delta": 0,
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— of — in plan",
-      "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page",
-        "denominator metric \"hiring_plan\" for \"hiring_accepted\" has no value"
-      ]
+      "caption": "2 of 29 in plan",
+      "rowCount": 2,
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
       "metricId": "hiring_joined",
       "periodStart": "2026-12-14",
       "periodEnd": "2026-12-20",
-      "raw": null,
-      "denominator": null,
-      "normalized": null,
+      "raw": 0,
+      "denominator": 29,
+      "normalized": 0,
       "priorRaw": 0,
       "priorNormalized": 0,
-      "delta": null,
-      "health": "missing",
+      "delta": 0,
+      "health": "untracked",
       "freshness": "unknown",
       "unit": "count",
-      "caption": "— of — in plan",
+      "caption": "0 of 29 in plan",
       "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
-      "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page",
-        "denominator metric \"hiring_plan\" for \"hiring_joined\" has no value"
-      ]
+      "computedAt": "2026-12-15T11:35:42.094Z",
+      "warnings": []
     },
     {
       "runId": "run-2026-12-14",
@@ -154,10 +139,11 @@
       "freshness": "unknown",
       "unit": "duration_days",
       "caption": "—",
-      "rowCount": 0,
-      "computedAt": "2026-12-14T05:14:12.291Z",
+      "rowCount": 113,
+      "computedAt": "2026-12-15T11:35:42.094Z",
       "warnings": [
-        "source \"hiring_tracker\" errored: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page"
+        "column \"days_to_close\" is not in the source at all - 113 rows skipped, not counted as 0",
+        "113 row(s) matched but none held a usable number in \"days_to_close\" - value is unknown, not 0"
       ]
     }
   ],
@@ -171,121 +157,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_accepted"
-      ],
-      "id": "missing_data:hiring_accepted",
-      "kind": "missing_data",
-      "title": "Offer accepted is missing",
-      "body": "Hiring tracker did not return a value for \"Offer accepted\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_in_process"
-      ],
-      "id": "missing_data:hiring_in_process",
-      "kind": "missing_data",
-      "title": "In process is missing",
-      "body": "Hiring tracker did not return a value for \"In process\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_joined"
-      ],
-      "id": "missing_data:hiring_joined",
-      "kind": "missing_data",
-      "title": "Joined is missing",
-      "body": "Hiring tracker did not return a value for \"Joined\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_offers_out"
-      ],
-      "id": "missing_data:hiring_offers_out",
-      "kind": "missing_data",
-      "title": "Offers out is missing",
-      "body": "Hiring tracker did not return a value for \"Offers out\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_open_roles"
-      ],
-      "id": "missing_data:hiring_open_roles",
-      "kind": "missing_data",
-      "title": "Open roles is missing",
-      "body": "Hiring tracker did not return a value for \"Open roles\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
-      "resolvedAt": null,
-      "metricIds": [
-        "hiring_plan"
-      ],
-      "id": "missing_data:hiring_plan",
-      "kind": "missing_data",
-      "title": "Openings in plan is missing",
-      "body": "Hiring tracker did not return a value for \"Openings in plan\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
-    },
-    {
-      "dept": "hiring",
-      "owner": "Satwik",
-      "ownerTeam": [
-        "Satwik",
-        "Omer",
-        "Rishi"
-      ],
-      "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_time_to_close"
@@ -293,7 +165,7 @@
       "id": "missing_data:hiring_time_to_close",
       "kind": "missing_data",
       "title": "Time to close is missing",
-      "body": "Hiring tracker did not return a value for \"Time to close\". Error: Hiring tracker: not connected yet - paste the link or upload a CSV on the Sources page. Satwik owns this source - it needs a successful sync before the next review."
+      "body": "Hiring tracker did not return a value for \"Time to close\". Error: column \"days_to_close\" is not in the source at all - 113 rows skipped, not counted as 0. Satwik owns this source - it needs a successful sync before the next review."
     },
     {
       "dept": "hiring",
@@ -304,7 +176,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_accepted"
@@ -323,7 +195,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_in_process"
@@ -342,7 +214,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_joined"
@@ -361,7 +233,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_offers_out"
@@ -380,7 +252,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_open_roles"
@@ -399,7 +271,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_plan"
@@ -418,7 +290,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_time_to_close"
@@ -437,7 +309,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_accepted"
@@ -456,7 +328,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_in_process"
@@ -475,7 +347,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_joined"
@@ -494,7 +366,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_offers_out"
@@ -513,7 +385,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_open_roles"
@@ -532,7 +404,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_plan"
@@ -551,7 +423,7 @@
         "Rishi"
       ],
       "raisedBy": "engine",
-      "raisedAt": "2026-12-14T05:14:12.291Z",
+      "raisedAt": "2026-12-15T11:35:42.094Z",
       "resolvedAt": null,
       "metricIds": [
         "hiring_time_to_close"
